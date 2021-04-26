@@ -36,3 +36,14 @@ The following members were present at the meeting: Antonio Kam Ho Tung (甘浩�
 The WRC discussed the WCA Staff feedback to the proposed Temporary Regulations and decided on what changes should be made to the proposed changes based on this feedback.
 
 There being no further business, the meeting was adjourned at 14:50 UTC+0.
+
+## 2020-11-21 WRC Meeting
+On November 21, 2020 at 10:00 UTC+0, the WCA Regulations Committee (the “WRC”) met for a private meeting via Google Meets. 
+
+The following members were present at the meeting: Antonio Kam Ho Tung (甘浩東), Iván Brigidano Pérez, Jules Desjardin, Lucas Garron, Oleg Gritsenko, and Pedro Miranda Moreira.
+
+The WRC discussed the release date of the 2021 Regulations, as well as some of the proposed changes in the Regulations ammendment. Finally, the WRC discussed some private matters.
+
+A public version of the meeting minutes can be found here: [2020-11-21 WRC Meeting](https://drive.google.com/file/d/1OWgeItgQVfQXpfJ4Qb_5p-WWAldScXtm/view?usp=sharing).
+
+There being no further business, the meeting was adjourned at 12:00 UTC+0.
