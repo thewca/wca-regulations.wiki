@@ -49,8 +49,6 @@ The following members were present at the meeting: Antonio Kam Ho Tung (甘浩�
 
 The WRC discussed the release date of the 2021 Regulations, as well as some of the proposed changes in the Regulations amendment. Finally, the WRC discussed some private matters.
 
-A public version of the meeting minutes can be found here: [2020-11-21 WRC Meeting](https://drive.google.com/file/d/1OWgeItgQVfQXpfJ4Qb_5p-WWAldScXtm/view?usp=sharing).
-
 There being no further business, the meeting was adjourned at 12:00 UTC+0.
 
 ## 2021-02-28 WRC Meeting
@@ -58,13 +56,9 @@ On February 28, 2021, at 09:00 UTC+0, the WCA Regulations Committee (the “WRC�
 
 The WRC discussed changes and adjustments to the 2021 Regulations amendment.
 
-The full meeting minutes can be found here: [2021-02-28 WRC Meeting](https://docs.google.com/document/d/14dWifVVM8WVFHFMBxWgd_unW2dFHXDUQD01mB56kSA8/edit?usp=sharing)
-
 ## 2021-03-27 WRC Meeting
 On March 27, 2021, at 11:00 UTC+0, the WCA Regulations Committee (the “WRC”) met for a private meeting via Google Meet. 
 
 The following members were present at the meeting: Antonio Kam Ho Tung (甘浩東), Han Wu (吳翰), Iván Brigidano Pérez, Jules Desjardin, Oleg Gritsenko, and Pedro Miranda.
 
 The WRC discussed the final version of changes for the WCA Regulations Update of 2021, after WCA Staff feedback, making the necessary adjustments for the amendment to be sent to the WCA Board.
-
-The full meeting minutes can be found here: [2021-03-27 WRC Meeting](https://docs.google.com/document/d/1jyD-N9P4kre6qt2J3ebPRz9qieiDBdBYq3B7krUi6bU/edit?usp=sharing)
