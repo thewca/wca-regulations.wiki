@@ -3,13 +3,13 @@
 The WRC’s main purpose is maintaining the Regulations. The WRC also takes the initiative to start additional projects to make the Regulations fair and practical.
 
 Please read the following (4 pages total):
-- [Motion 10.2017.2 — WCA Regulations Committee](https://www.worldcubeassociation.org/documents/motions/10.2017.2%20-%20Regulations%20Committee.pdf)
-- [Motion 10.2019.0 — WCA Committees and Teams](https://www.worldcubeassociation.org/documents/motions/10.2019.0%20-%20Committees%20and%20Teams.pdf)
-- [Motion 19.2017.1 — Competition Regulations and Guidelines](https://www.worldcubeassociation.org/documents/motions/19.2017.1%20-%20Regulations%20and%20Guidelines.pdf)
+- [Motion 10.2021.9 — WCA Regulations Committee](https://www.worldcubeassociation.org/documents/motions/10.2021.9%20-%20Regulations%20Committee.pdf)
+- [Motion 10.2022.0 — WCA Committees and Teams](https://www.worldcubeassociation.org/documents/motions/10.2022.0%20-%20Committees%20and%20Teams.pdf)
+- [Motion 19.2021.1 — Competition Regulations and Guidelines](https://www.worldcubeassociation.org/documents/motions/19.2021.1%20-%20Regulations%20and%20Guidelines.pdf)
 
 ## Members
 
-Per [Motion 10.2019.0 (Regulation 4.2)](https://www.worldcubeassociation.org/documents/motions/10.2019.0%20-%20Committees%20and%20Teams.pdf), the **WRC Leader** is ultimately responsible for most of the WRC’s work (similar to how a Delegate is responsible for a competition).  
+Per [Motion 10.2022.0 (Regulation 4.2)](https://www.worldcubeassociation.org/documents/motions/10.2022.0%20-%20Committees%20and%20Teams.pdf), the **WRC Leader** is ultimately responsible for most of the WRC’s work (similar to how a Delegate is responsible for a competition).  
 The WRC does not yet have **senior members** as of mid-2019.  
 Most members are **regular members**.
 
