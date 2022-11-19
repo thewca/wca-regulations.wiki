@@ -6,13 +6,18 @@ The WRC operates with two branches:
 
 By default, please submit it using **`draft`** as the base branch.
 
-If your pull request addresses satisfies both of the following, it could qualify as a *textual revisions* and you may submit using **`official`** as the base branch:
+## Textual revisions
 
-- It rephrases an existing Regulation to be more clear.
-- The change is valuable for clarity (e.g. for it removes ambiguity for people who do not natively speak English, or who might otherwise misinterpret a Regulation without context), without substantial change in meaning. (Essentially, it is not creating "new" Regulations.)
+Per the [WCA Motion for Amendments of Regulations](https://www.worldcubeassociation.org/documents/motions/14.2022.1%20-%20Amendments%20of%20Regulations.pdf):
+
+> Amendments consisting of changes that are urgent and/or corrections of clerical errors may be
+processed as an update of the Regulations and can be handed over to the WCA Board directly,
+without the process described in Article 1 of this Motion.
+
+We consider such pull requests *textual revisions*, and you may submit them using **`official`** as the base branch.
 
 We need to make textual revisions against `official` because once the changes are merged into `official`, the WRC will merge `official` into `draft` to port your changes to the current work-in-progress version.
 It's necessary, as doing it the other way around (merging first in `draft`, then backporting to `official`) would also bring all the current major changes from `draft` to `official`, which is definitely not something we want.
 Other options (such as cherry-picking) are not viable, as we want `draft` and `official` to share the same history (and not rewrite it!).
 
-In general, we will only fix minor typos in `draft` and include them in the following `official` release.
+In general, we don't issue textual revisions for minor fixes like typos, preferring to merge them into `draft` and include them in the following `official` release. This allows us to respect the WCA Board's limited time by avoiding too many updates to the Regulations.
