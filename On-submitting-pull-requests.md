@@ -20,4 +20,4 @@ We need to make textual revisions against `official` because once the changes ar
 It's necessary, as doing it the other way around (merging first in `draft`, then backporting to `official`) would also bring all the current major changes from `draft` to `official`, which is definitely not something we want.
 Other options (such as cherry-picking) are not viable, as we want `draft` and `official` to share the same history (and not rewrite it!).
 
-In general, we don't issue textual revisions for minor fixes like typos, preferring to merge them into `draft` and include them in the following `official` release. This allows us to respect the WCA Board's limited time by avoiding too many updates to the Regulations.
+In general, we don't issue textual revisions for minor fixes like typos, preferring to merge them into `draft` and include them in the following `official` release. This allows us to respect the WCA Board's limited time by avoiding too many individual updates to the official version.
