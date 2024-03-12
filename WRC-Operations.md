@@ -10,8 +10,6 @@ Please read the following (4 pages total):
 ## Members
 
 Per [Motion 10.2022.0 (Regulation 4.2)](https://www.worldcubeassociation.org/documents/motions/10.2022.0%20-%20Committees%20and%20Teams.pdf), the **WRC Leader** is ultimately responsible for most of the WRC’s work (similar to how a Delegate is responsible for a competition).  
-The WRC does not yet have **senior members** as of mid-2019.  
-Most members are **regular members**.
 
 # Member Responsibilities
 
@@ -30,10 +28,6 @@ Every WRC member is expected to regularly take on specific responsibilities from
 - Manage feedback from the community.
 - Lead important proposals or projects.
     - See [WRC Projects (Mid-2019)](https://github.com/thewca/wca-regulations/issues/767) for current ones.
-
-## Meetings
-
-We will aim to have regular meetings (≈1/month) based on time zone accommodations. Meetings may be **recorded and made available to the public**, and possibly live-streamed in the future in order to set a standard of transparency and invite regular input from the community. WRC members are expected to make a reasonable effort to participate in meetings when they can.
 
 # Decision Process
 
